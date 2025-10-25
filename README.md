@@ -36,7 +36,7 @@ This project implements a house price prediction model achieving **97% accuracy 
 
 ## 📊 Dataset Features
 
-The dataset is publicly downloadable from kaggle.com and contains a large number of features:
+The dataset is publicly downloadable from [Kaggle](https://www.kaggle.com/datasets/harishkumardatalab/housing-price-prediction) and contains a large number of features:
 
 - `area`: House area in square feet
 - `bedrooms`: Number of bedrooms
